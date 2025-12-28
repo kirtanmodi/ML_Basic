@@ -1,0 +1,178 @@
+[
+  {
+    "id": "article-001",
+    "title": "Introduction to Machine Learning Algorithms",
+    "category": "tech",
+    "length": "long",
+    "content": "Machine learning is a subset of artificial intelligence that enables systems to learn and improve from experience. This comprehensive guide covers supervised learning, unsupervised learning, and reinforcement learning paradigms. We explore decision trees, neural networks, and support vector machines in detail. Understanding these fundamentals is crucial for anyone entering the field of data science."
+  },
+  {
+    "id": "article-002",
+    "title": "Quick Guide to TypeScript Basics",
+    "category": "tech",
+    "length": "short",
+    "content": "TypeScript adds static typing to JavaScript. Learn the basics: type annotations, interfaces, and generics. These features help catch errors early and improve code maintainability."
+  },
+  {
+    "id": "article-003",
+    "title": "Understanding Stock Market Fundamentals",
+    "category": "finance",
+    "length": "medium",
+    "content": "The stock market is where buyers and sellers trade shares of publicly listed companies. This article covers market indices, trading mechanisms, and basic valuation metrics like P/E ratios and market capitalization. Understanding these concepts is essential for any investor."
+  },
+  {
+    "id": "article-004",
+    "title": "5 Morning Habits for Better Health",
+    "category": "health",
+    "length": "short",
+    "content": "Start your day right with these simple habits: hydrate immediately, stretch for 5 minutes, eat a protein-rich breakfast, practice gratitude, and avoid screens for the first 30 minutes."
+  },
+  {
+    "id": "article-005",
+    "title": "The Science of Black Holes",
+    "category": "science",
+    "length": "long",
+    "content": "Black holes are regions of spacetime where gravity is so strong that nothing can escape. This article explores the formation of black holes, event horizons, Hawking radiation, and recent discoveries from gravitational wave observations. We also discuss supermassive black holes at galaxy centers and their role in cosmic evolution."
+  },
+  {
+    "id": "article-006",
+    "title": "Minimalist Living Tips",
+    "category": "lifestyle",
+    "length": "short",
+    "content": "Embrace minimalism: declutter one room at a time, adopt a capsule wardrobe, and focus on experiences over possessions. Less stuff means more freedom and less stress."
+  },
+  {
+    "id": "article-007",
+    "title": "Building REST APIs with Node.js",
+    "category": "tech",
+    "length": "medium",
+    "content": "Learn to build robust REST APIs using Node.js and Express. This guide covers routing, middleware, error handling, and authentication patterns. We also discuss best practices for API versioning and documentation using OpenAPI specifications."
+  },
+  {
+    "id": "article-008",
+    "title": "Cryptocurrency Investment Strategies",
+    "category": "finance",
+    "length": "long",
+    "content": "Cryptocurrency markets are highly volatile and require careful strategy. This comprehensive guide covers dollar-cost averaging, portfolio diversification across different crypto assets, understanding market cycles, risk management techniques, and the importance of cold storage for long-term holdings. We also analyze the correlation between crypto and traditional markets."
+  },
+  {
+    "id": "article-009",
+    "title": "Benefits of Mediterranean Diet",
+    "category": "health",
+    "length": "medium",
+    "content": "The Mediterranean diet emphasizes whole grains, olive oil, fish, and vegetables. Research shows it reduces heart disease risk, improves brain health, and promotes longevity. This article provides practical tips for transitioning to this eating pattern and includes sample meal plans."
+  },
+  {
+    "id": "article-010",
+    "title": "Quantum Computing Explained",
+    "category": "science",
+    "length": "medium",
+    "content": "Quantum computers use qubits instead of classical bits, enabling parallel processing through superposition and entanglement. This article explains quantum gates, quantum algorithms like Shor's and Grover's, and current hardware approaches from IBM, Google, and startups."
+  },
+  {
+    "id": "article-011",
+    "title": "Remote Work Productivity Hacks",
+    "category": "lifestyle",
+    "length": "medium",
+    "content": "Working from home requires discipline and structure. Establish a dedicated workspace, maintain regular hours, use the Pomodoro technique, and communicate proactively with your team. This guide also covers tools for collaboration and strategies for avoiding burnout."
+  },
+  {
+    "id": "article-012",
+    "title": "React Hooks Deep Dive",
+    "category": "tech",
+    "length": "long",
+    "content": "React Hooks revolutionized functional components. This deep dive covers useState, useEffect, useContext, useReducer, and custom hooks. We explore common patterns, performance optimization with useMemo and useCallback, and best practices for hook composition. Advanced topics include the rules of hooks and concurrent mode considerations."
+  },
+  {
+    "id": "article-013",
+    "title": "Understanding ETFs",
+    "category": "finance",
+    "length": "short",
+    "content": "Exchange-traded funds combine the diversification of mutual funds with stock-like trading. They offer low fees and tax efficiency. Popular types include index ETFs, sector ETFs, and bond ETFs."
+  },
+  {
+    "id": "article-014",
+    "title": "Sleep Hygiene Basics",
+    "category": "health",
+    "length": "short",
+    "content": "Better sleep starts with good habits: consistent bedtime, cool dark room, no screens before bed, limit caffeine after noon, and avoid heavy meals at night."
+  },
+  {
+    "id": "article-015",
+    "title": "CRISPR Gene Editing Revolution",
+    "category": "science",
+    "length": "long",
+    "content": "CRISPR-Cas9 has transformed genetic engineering by enabling precise DNA editing. This article covers the mechanism of CRISPR, its applications in medicine and agriculture, ethical considerations, and recent clinical trials. We also discuss next-generation editing tools like base editing and prime editing."
+  },
+  {
+    "id": "article-016",
+    "title": "Urban Gardening for Beginners",
+    "category": "lifestyle",
+    "length": "medium",
+    "content": "You don't need a yard to grow food. Container gardening, vertical systems, and community plots make urban gardening accessible. This guide covers soil, sunlight requirements, easy starter plants like herbs and tomatoes, and seasonal planning for city dwellers."
+  },
+  {
+    "id": "article-017",
+    "title": "Database Design Principles",
+    "category": "tech",
+    "length": "medium",
+    "content": "Good database design is foundational for scalable applications. Learn about normalization, indexing strategies, relationship types, and when to denormalize for performance. We cover both SQL and NoSQL design patterns and trade-offs."
+  },
+  {
+    "id": "article-018",
+    "title": "Personal Finance 101",
+    "category": "finance",
+    "length": "medium",
+    "content": "Build a strong financial foundation: create an emergency fund, pay off high-interest debt, maximize retirement account contributions, and invest in low-cost index funds. This article covers budgeting methods and the psychology of saving."
+  },
+  {
+    "id": "article-019",
+    "title": "HIIT Workouts Explained",
+    "category": "health",
+    "length": "medium",
+    "content": "High-Intensity Interval Training alternates between intense effort and recovery periods. Studies show HIIT improves cardiovascular health and burns more calories than steady-state cardio. This guide includes sample workouts and safety considerations."
+  },
+  {
+    "id": "article-020",
+    "title": "Mars Colonization Challenges",
+    "category": "science",
+    "length": "long",
+    "content": "Establishing a human presence on Mars requires solving numerous challenges: radiation protection, food production, water extraction, life support systems, and psychological factors. This article examines current plans from NASA and SpaceX, technological hurdles, and timelines for human missions to the Red Planet."
+  },
+  {
+    "id": "article-021",
+    "title": "Coffee Brewing Methods",
+    "category": "lifestyle",
+    "length": "short",
+    "content": "From pour-over to espresso, each brewing method extracts coffee differently. French press offers full body, pour-over gives clarity, and espresso delivers intensity. Choose based on your taste preference."
+  },
+  {
+    "id": "article-022",
+    "title": "Git Workflow Best Practices",
+    "category": "tech",
+    "length": "short",
+    "content": "Use feature branches, write meaningful commit messages, rebase for clean history, and review code before merging. These practices make collaboration smoother and debugging easier."
+  },
+  {
+    "id": "article-023",
+    "title": "Understanding Inflation",
+    "category": "finance",
+    "length": "short",
+    "content": "Inflation erodes purchasing power over time. Central banks use interest rates to manage it. Investors can protect against inflation through TIPS, real estate, and equities."
+  },
+  {
+    "id": "article-024",
+    "title": "Stress Management Techniques",
+    "category": "health",
+    "length": "long",
+    "content": "Chronic stress harms both mental and physical health. This comprehensive guide covers evidence-based techniques: mindfulness meditation, progressive muscle relaxation, cognitive behavioral strategies, exercise, and social connection. We also discuss when to seek professional help and how to build long-term resilience."
+  },
+  {
+    "id": "article-025",
+    "title": "Climate Change Science",
+    "category": "science",
+    "length": "medium",
+    "content": "Global temperatures are rising due to greenhouse gas emissions. This article explains the carbon cycle, feedback loops, tipping points, and projected impacts. We cover mitigation strategies and the role of renewable energy in transitioning to a sustainable future."
+  }
+]
+
